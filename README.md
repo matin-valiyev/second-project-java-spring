@@ -100,23 +100,3 @@ Update - PUT
 <img width="998" height="907" alt="Screenshot 2026-01-13 124853" src="https://github.com/user-attachments/assets/31189ea4-f32d-4769-acf6-ba7cfd4f1308" />
 <img width="969" height="333" alt="Screenshot 2026-01-13 124931" src="https://github.com/user-attachments/assets/e6703c10-f5b0-4f96-8edd-3fb9500ccfaf" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Swagger / OpenAPI
